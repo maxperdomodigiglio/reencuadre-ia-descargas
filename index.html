@@ -125,5 +125,20 @@
       @compra_btc</a>
     <span class="chico">Código abierto en <a href="https://github.com/maxperdomodigiglio/reencuadre-ia">GitHub</a></span>
   </footer>
+  <script>
+    // Contador de descargas: al tocar un botón avisa a GitHub en segundo plano.
+    // Los links no cambian y la descarga sale igual aunque el aviso falle.
+    (function () {
+      var base = "https://github.com/maxperdomodigiglio/reencuadre-ia/releases/download/contador/";
+      var cual = { "ReencuadreIA-Windows.exe": "descarga-windows.txt", "ReencuadreIA-Mac.zip": "descarga-mac.txt" };
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        var archivo = cual[a.getAttribute("href")];
+        if (!archivo) return;
+        a.addEventListener("click", function () {
+          try { fetch(base + archivo, { mode: "no-cors", cache: "no-store", keepalive: true }); } catch (e) {}
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
