@@ -37,6 +37,7 @@
     .nota { color:var(--sub); font-size:13px; text-align:center; }
     .demo { margin:34px auto 0; max-width:1060px; border-radius:18px; padding:8px; background:linear-gradient(135deg,rgba(61,220,151,.5),rgba(69,200,255,.5)); box-shadow:0 30px 80px rgba(0,0,0,.55); }
     .demo video { display:block; width:100%; height:auto; border-radius:12px; background:#000; aspect-ratio:1280/540; }
+    .demo.ui video { aspect-ratio:16/9; }
     .demo p { margin:8px 6px 2px; font-size:13px; color:#06110c; font-weight:600; text-align:center; }
     h2 { font-size:clamp(24px,3.6vw,34px); text-align:center; margin:84px 0 8px; letter-spacing:-.5px; }
     .sub2 { text-align:center; color:var(--sub); margin:0 auto 28px; max-width:620px; }
@@ -66,14 +67,14 @@
     .idioma { display:inline-flex; border:1px solid var(--borde); border-radius:99px; overflow:hidden; }
     .idioma button { background:none; border:0; color:var(--sub); font:600 12px system-ui; padding:5px 9px; cursor:pointer; }
     .idioma button.on { background:var(--bg3); color:var(--txt); }
-    @media (max-width:520px) { nav a[href='#funciones'] { display:none; } }
+    @media (max-width:620px) { nav a[href='#funciones'], nav a[href='#uso'] { display:none; } }
     @media (prefers-reduced-motion:reduce) { a.boton { transition:none; } }
   </style>
 </head>
 <body>
   <div class="ancho">
     <nav><img src="icono.png" alt=""><b>RETIMORPH</b><span class="esp"></span>
-      <span class="idioma"><button data-l="es">ES</button><button data-l="en">EN</button></span><a href="#funciones">Funciones</a><a class="chip" href="#descargar">Descargar gratis</a></nav>
+      <span class="idioma"><button data-l="es">ES</button><button data-l="en">EN</button></span><a href="#uso">Cómo se usa</a><a href="#funciones">Funciones</a><a class="chip" href="#descargar">Descargar gratis</a></nav>
 
     <header class="hero">
       <span class="pildora">Versión 1.6.0 · gratis · Windows y Mac</span>
@@ -92,6 +93,14 @@
       <video src="demo.mp4" poster="demo.jpg" autoplay muted loop playsinline preload="metadata"
         aria-label="La toma original en 16:9 y al lado el reel vertical 9:16 que arma Retimorph siguiendo al perro"></video>
       <p>Toma original de GoPro (izquierda) → reel 9:16 que sigue al sujeto solo (derecha)</p>
+    </figure>
+
+    <h2 id="uso">Así se usa</h2>
+    <p class="sub2">Un skater en Libertador: Retimorph lo reconoce, el recuadro lo sigue solo y a la derecha ves el vertical en vivo. Después elegís el color y los filtros, y exportás.</p>
+    <figure class="demo ui">
+      <video src="ui.mp4" poster="ui.jpg" autoplay muted loop playsinline preload="metadata"
+        aria-label="La interfaz de Retimorph siguiendo a un skater, con la vista vertical en vivo, el color y la exportación"></video>
+      <p>La interfaz real de Retimorph con una toma de skate en Libertador</p>
     </figure>
 
     <h2 id="funciones">Todo lo que necesita un reel de acción</h2>
@@ -173,15 +182,15 @@
   // Español / inglés: textos en inglés por elemento; el español es el HTML original
   (function () {
     var EN = [
-      ['nav a[href="#funciones"]', ['Features']], ['nav a.chip', ['Free download']],
+      ['nav a[href="#funciones"]', ['Features']], ['nav a[href="#uso"]', ['How it works']], ['nav a.chip', ['Free download']],
       ['.pildora', ['Version 1.6.0 · free · Windows & Mac']],
       ['h1', ['Your footage, vertical and <span>following the subject</span>']],
       ['.bajada', ['Open your drone, FPV or GoPro video and Retimorph turns it into a <b>9:16 reel</b> that follows whoever you pick, with <b>smooth slow motion</b>, <b>gyro stabilization</b>, lens correction, color and 4K.']],
       ['.ctas a', ['Download for Windows', 'Download for Mac']],
       ['.nota', ['Windows 10/11 · Apple silicon Mac · everything runs on your computer, nothing is uploaded']],
-      ['.demo p', ['Original GoPro shot (left) → 9:16 reel that follows the subject automatically (right)']],
-      ['main h2, .ancho > h2', ['Everything an action reel needs', 'From clip to reel in three steps', 'Download it for free']],
-      ['.sub2', ['Built for FPV, drones and sports, where the subject moves all over the frame.', 'No accounts, no subscriptions. In English or Spanish.', 'The first install downloads Python, PyTorch and the AI models.']],
+      ['.demo p', ['Original GoPro shot (left) → 9:16 reel that follows the subject automatically (right)', 'The real Retimorph interface with a skate shot on Libertador Avenue']],
+      ['main h2, .ancho > h2', ['How it works', 'Everything an action reel needs', 'From clip to reel in three steps', 'Download it for free']],
+      ['.sub2', ['A skater on Libertador Avenue: Retimorph recognizes him, the crop follows him on its own and the live vertical view is on the right. Then you pick the color and filters, and export.', 'Built for FPV, drones and sports, where the subject moves all over the frame.', 'No accounts, no subscriptions. In English or Spanish.', 'The first install downloads Python, PyTorch and the AI models.']],
       ['.f h3', ['Follows the subject', 'AI slow motion', 'Gyro stabilization', 'No lens distortion', 'Color and filters', 'Editing and transitions', '4K and ProRes', 'Protects your computer']],
       ['.f p', ['Splits the shots, recognizes people, boards, bikes, cars and dogs, and builds a smooth 9:16, 4:5 or 1:1 that follows them.',
         'Optical flow (RIFE): speed ramps drawn on the timeline, 60/120 fps and slow motion without stutter.',
