@@ -3,122 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Retimorph — Descargar para Windows y Mac</title>
-  <meta name="description" content="Retimorph: advanced video processing. Reencuadre vertical con IA, optical flow, estabilización con giroscopio, corrección de lente y color. Para Windows y Mac.">
+  <title>Retimorph — Reencuadre vertical con IA para FPV y acción · Windows y Mac</title>
+  <meta name="description" content="Retimorph pasa tus tomas horizontales a vertical siguiendo al sujeto, con cámaras lentas por optical flow, estabilización con giroscopio, corrección de lente, color y 4K. Gratis para Windows y Mac.">
   <link rel="icon" href="favicon.png">
-  <meta property="og:title" content="Retimorph">
-  <meta property="og:description" content="Reencuadre vertical con IA, optical flow, estabilización con giroscopio y color. Windows y Mac.">
-  <meta property="og:image" content="icono.png">
+  <meta property="og:title" content="Retimorph — Reframe. Reshape. Retiming.">
+  <meta property="og:description" content="Tus tomas de FPV y acción, en vertical y siguiendo al sujeto. Gratis para Windows y Mac.">
+  <meta property="og:image" content="demo.jpg">
   <style>
-    :root { --bg: #0f1115; --bg2: #161a21; --bg3: #1e232c; --borde: #2a303b; --txt: #e8eaee; --sub: #9aa3b2;
-      --acento: #3ddc97; --acento2: #2bb57b; --cian: #45c8ff; }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; background: var(--bg); color: var(--txt);
-      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    body { min-height: 100vh; display: flex; flex-direction: column;
-      background: radial-gradient(900px 500px at 50% -120px, rgba(61, 220, 151, .13), transparent 70%), var(--bg); }
-    main { flex: 1; width: 100%; max-width: 860px; margin: 0 auto; padding: 56px 22px 32px; }
-    .marca { display: flex; align-items: center; gap: 16px; }
-    .marca img { width: 64px; height: 64px; border-radius: 16px; }
-    h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.1; margin: 0; letter-spacing: -.5px; }
-    .version { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--sub); border: 1px solid var(--borde);
-      border-radius: 99px; padding: 2px 10px; }
-    .lema { margin: 8px 0 0; font-size: 12px; letter-spacing: 4px; color: var(--sub); }
-    .lema2 { margin: 2px 0 0; font-size: 15px; font-weight: 600; }
-    .bajada { color: var(--sub); font-size: 18px; max-width: 640px; margin: 22px 0 36px; }
-    .bajada b { color: var(--txt); font-weight: 600; }
-    .descargas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .tarjeta { background: var(--bg2); border: 1px solid var(--borde); border-radius: 14px; padding: 22px; display: flex;
-      flex-direction: column; gap: 14px; }
-    .tarjeta h2 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 10px; }
-    .tarjeta h2 svg { width: 24px; height: 24px; fill: currentColor; }
-    .req { color: var(--sub); font-size: 14px; margin: 0; }
-    a.boton { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none;
-      background: var(--acento); color: #06110c; font-weight: 700; font-size: 17px; border-radius: 10px; padding: 14px 18px;
-      transition: background .15s, transform .15s; }
-    a.boton:hover { background: var(--acento2); }
-    a.boton:active { transform: translateY(1px); }
-    a.boton:focus-visible, footer a:focus-visible { outline: 2px solid var(--cian); outline-offset: 3px; }
-    a.boton svg { width: 20px; height: 20px; fill: currentColor; }
-    details { font-size: 14px; color: var(--sub); }
-    details summary { cursor: pointer; color: var(--txt); }
-    details ol { margin: 8px 0 0; padding-left: 20px; }
-    details li + li { margin-top: 4px; }
-    .que { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 24px;
-      color: var(--sub); font-size: 14px; padding: 0; list-style: none; }
-    .que li { padding-left: 18px; position: relative; }
-    .que li::before { content: ""; position: absolute; left: 0; top: .6em; width: 7px; height: 7px; border-radius: 2px;
-      background: var(--acento); }
-    footer { border-top: 1px solid var(--borde); padding: 26px 22px 34px; text-align: center; }
-    footer a.insta { display: inline-flex; align-items: center; gap: 10px; color: var(--txt); text-decoration: none;
-      font-weight: 600; font-size: 17px; padding: 8px 14px; border-radius: 10px; }
-    footer a.insta:hover { background: var(--bg2); }
-    footer a.insta svg { width: 24px; height: 24px; }
-    footer .chico { display: block; margin-top: 10px; color: var(--sub); font-size: 13px; }
-    footer .chico a { color: var(--sub); }
+    :root { --bg:#0b0d11; --bg2:#141821; --bg3:#1c212b; --borde:#262c38; --txt:#eef0f4; --sub:#9aa3b2; --acento:#3ddc97; --acento2:#2bb57b; --cian:#45c8ff; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+    body { background:radial-gradient(1000px 560px at 70% -160px,rgba(69,200,255,.16),transparent 70%),radial-gradient(900px 520px at 10% -120px,rgba(61,220,151,.16),transparent 70%),var(--bg); }
+    .ancho { max-width:1120px; margin:0 auto; padding:0 22px; }
+    nav { display:flex; align-items:center; gap:12px; padding:20px 0; }
+    nav img { width:34px; height:34px; border-radius:9px; }
+    nav b { letter-spacing:3px; font-size:15px; }
+    nav .esp { flex:1; }
+    nav a { color:var(--sub); text-decoration:none; font-size:14px; }
+    nav a.chip { color:#06110c; background:var(--acento); padding:7px 14px; border-radius:99px; font-weight:700; }
+    .hero { text-align:center; padding:34px 0 10px; }
+    .pildora { display:inline-block; font-size:13px; color:var(--acento); border:1px solid #24553f; background:rgba(61,220,151,.08); border-radius:99px; padding:4px 12px; }
+    h1 { font-size:clamp(34px,6.4vw,66px); line-height:1.04; margin:18px auto 0; letter-spacing:-1.5px; max-width:900px; }
+    h1 span { background:linear-gradient(90deg,var(--acento),var(--cian)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lema { letter-spacing:5px; font-size:12px; color:var(--sub); margin-top:14px; }
+    .bajada { color:var(--sub); font-size:clamp(16px,2.2vw,19px); max-width:700px; margin:16px auto 0; }
+    .bajada b { color:var(--txt); font-weight:600; }
+    .ctas { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:28px 0 8px; }
+    a.boton { display:inline-flex; align-items:center; gap:10px; text-decoration:none; background:var(--acento); color:#06110c; font-weight:700; font-size:17px; border-radius:12px; padding:14px 22px; box-shadow:0 10px 30px rgba(61,220,151,.25); transition:transform .15s,background .15s; }
+    a.boton.sec { background:var(--bg3); color:var(--txt); border:1px solid var(--borde); box-shadow:none; }
+    a.boton:hover { transform:translateY(-2px); } a.boton.sec:hover { background:#232936; }
+    a.boton svg { width:20px; height:20px; fill:currentColor; }
+    a:focus-visible { outline:2px solid var(--cian); outline-offset:3px; }
+    .nota { color:var(--sub); font-size:13px; text-align:center; }
+    .demo { margin:34px auto 0; max-width:1060px; border-radius:18px; padding:8px; background:linear-gradient(135deg,rgba(61,220,151,.5),rgba(69,200,255,.5)); box-shadow:0 30px 80px rgba(0,0,0,.55); }
+    .demo video { display:block; width:100%; height:auto; border-radius:12px; background:#000; aspect-ratio:1280/540; }
+    .demo p { margin:8px 6px 2px; font-size:13px; color:#06110c; font-weight:600; text-align:center; }
+    h2 { font-size:clamp(24px,3.6vw,34px); text-align:center; margin:84px 0 8px; letter-spacing:-.5px; }
+    .sub2 { text-align:center; color:var(--sub); margin:0 auto 28px; max-width:620px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+    .f { background:var(--bg2); border:1px solid var(--borde); border-radius:16px; padding:20px; }
+    .f i { font-style:normal; font-size:26px; }
+    .f h3 { margin:8px 0 4px; font-size:17px; }
+    .f p { margin:0; color:var(--sub); font-size:14px; }
+    .pasos { counter-reset:p; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .pasos div { counter-increment:p; padding:20px; border-radius:16px; border:1px dashed var(--borde); }
+    .pasos div::before { content:counter(p); display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background:var(--acento); color:#06110c; font-weight:800; margin-bottom:8px; }
+    .pasos b { display:block; } .pasos span { color:var(--sub); font-size:14px; }
+    .descargas { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+    .tarjeta { background:var(--bg2); border:1px solid var(--borde); border-radius:18px; padding:24px; display:flex; flex-direction:column; gap:14px; }
+    .tarjeta h3 { margin:0; font-size:22px; display:flex; align-items:center; gap:10px; }
+    .tarjeta h3 svg { width:26px; height:26px; fill:currentColor; }
+    .tarjeta .req { color:var(--sub); font-size:14px; margin:0; }
+    .tarjeta a.boton { justify-content:center; }
+    details { font-size:14px; color:var(--sub); } details summary { cursor:pointer; color:var(--txt); }
+    details ol { margin:8px 0 0; padding-left:20px; } details li+li { margin-top:4px; }
+    .gratis { text-align:center; margin:18px 0 0; color:var(--sub); font-size:14px; }
+    footer { border-top:1px solid var(--borde); margin-top:84px; padding:30px 22px 40px; text-align:center; }
+    footer a.insta { display:inline-flex; align-items:center; gap:10px; color:var(--txt); text-decoration:none; font-weight:600; font-size:17px; padding:8px 14px; border-radius:10px; }
+    footer a.insta:hover { background:var(--bg2); } footer a.insta svg { width:24px; height:24px; }
+    footer .chico { display:block; margin-top:10px; color:var(--sub); font-size:13px; } footer .chico a { color:var(--sub); }
+    nav a.chip { white-space:nowrap; }
+    @media (max-width:520px) { nav a[href='#funciones'] { display:none; } }
+    @media (prefers-reduced-motion:reduce) { a.boton { transition:none; } }
   </style>
 </head>
 <body>
-  <main>
-    <div class="marca">
-      <img src="icono.png" alt="" width="64" height="64">
-      <div>
-        <h1>Retimorph</h1>
-        <p class="lema">ADVANCED VIDEO PROCESSING</p>
-        <p class="lema2">Reframe. Reshape. Retiming.</p>
-        <span class="version">Versión 1.6.0 · antes Reencuadre IA</span>
-      </div>
-    </div>
-    <p class="bajada">Pasá tus tomas de drone y FPV a <b>vertical</b> siguiendo al sujeto, con <b>cámaras lentas suaves</b>
-      (optical flow con IA), <b>estabilización con giroscopio</b>, corrección de lente, color y exportación en 4K.</p>
+  <div class="ancho">
+    <nav><img src="icono.png" alt=""><b>RETIMORPH</b><span class="esp"></span>
+      <a href="#funciones">Funciones</a><a class="chip" href="#descargar">Descargar gratis</a></nav>
 
-    <section class="descargas" aria-label="Descargas">
-      <div class="tarjeta">
-        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.1 10.4 4v7.2H3V5.1Zm0 13.8 7.4 1.1v-7.1H3v6Zm8.3 1.2L21 21.5v-8.6h-9.7v7.2Zm0-16.2v7.3H21V2.5l-9.7 1.4Z"/></svg>Windows</h2>
-        <p class="req">Windows 10 u 11 de 64 bits. Con placa NVIDIA (RTX) va mucho más rápido.</p>
-        <a class="boton" href="Retimorph-Windows.exe" download>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>
-          Descargar para Windows</a>
-        <details>
-          <summary>Cómo se instala</summary>
-          <ol>
-            <li>Abrí <b>Retimorph-Windows.exe</b>. Si aparece "Windows protegió tu PC": <i>Más información</i> → <i>Ejecutar de todas formas</i>.</li>
-            <li>Durante la instalación se bajan Python, PyTorch y los modelos (unos 4 GB la primera vez). No cierres la ventana negra.</li>
-            <li>Queda en el menú Inicio y en el escritorio. Tus videos van en Documentos\Retimorph (si ya tenías Reencuadre IA, se actualiza encima y sigue usando su carpeta).</li>
-          </ol>
-        </details>
+    <header class="hero">
+      <span class="pildora">Versión 1.6.0 · gratis · Windows y Mac</span>
+      <h1>Tus tomas, en vertical y <span>siguiendo al sujeto</span></h1>
+      <div class="lema">ADVANCED VIDEO PROCESSING · REFRAME. RESHAPE. RETIMING.</div>
+      <p class="bajada">Abrís el video de tu drone, FPV o GoPro y Retimorph lo convierte en un <b>reel 9:16</b> que sigue
+        a quien elijas, con <b>cámaras lentas suaves</b>, <b>estabilización con giroscopio</b>, lente corregido, color y 4K.</p>
+      <div class="ctas">
+        <a class="boton" href="Retimorph-Windows.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>Descargar para Windows</a>
+        <a class="boton sec" href="Retimorph-Mac.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>Descargar para Mac</a>
       </div>
+      <p class="nota">Windows 10/11 · Mac con chip Apple · todo se procesa en tu compu, nada se sube a internet</p>
+    </header>
 
-      <div class="tarjeta">
-        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5Z"/></svg>Mac</h2>
-        <p class="req">Mac con chip Apple (M1, M2, M3, M4 o posterior) y macOS 13 o más nuevo.</p>
-        <a class="boton" href="Retimorph-Mac.zip" download>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>
-          Descargar para Mac</a>
-        <details>
-          <summary>Cómo se instala</summary>
-          <ol>
-            <li>Abrí <b>Retimorph-Mac.zip</b> (se descomprime solo) y arrastrá <b>Retimorph</b> a Aplicaciones.</li>
-            <li>La primera vez macOS no la deja abrir porque no está firmada por Apple: <i>Ajustes del Sistema</i> →
-              <i>Privacidad y seguridad</i> → abajo de todo <i>Abrir de todos modos</i>.</li>
-            <li>Se abre la Terminal y baja Python, PyTorch y los modelos (unos 1,5 GB). Al terminar, la app se abre sola.
-              Tus videos van en Películas/Retimorph.</li>
-          </ol>
-        </details>
-      </div>
+    <figure class="demo">
+      <video src="demo.mp4" poster="demo.jpg" autoplay muted loop playsinline preload="metadata"
+        aria-label="La toma original en 16:9 y al lado el reel vertical 9:16 que arma Retimorph siguiendo al perro"></video>
+      <p>Toma original de GoPro (izquierda) → reel 9:16 que sigue al sujeto solo (derecha)</p>
+    </figure>
+
+    <h2 id="funciones">Todo lo que necesita un reel de acción</h2>
+    <p class="sub2">Pensado para FPV, drones y deportes, donde el sujeto se mueve por todo el cuadro.</p>
+    <section class="grid">
+      <div class="f"><i>🎯</i><h3>Sigue al sujeto</h3><p>Separa las tomas, reconoce personas, tablas, bicis, autos y perros, y arma el 9:16, 4:5 o 1:1 que los sigue suave.</p></div>
+      <div class="f"><i>🌊</i><h3>Cámara lenta con IA</h3><p>Optical flow (RIFE): rampas de velocidad dibujadas en la línea de tiempo, 60/120 fps y cámaras lentas sin saltos.</p></div>
+      <div class="f"><i>🧭</i><h3>Estabilización con giroscopio</h3><p>Lee el giroscopio de GoPro, DJI e Insta360 o tu blackbox de Betaflight; nivela el horizonte y corrige el rolling shutter.</p></div>
+      <div class="f"><i>🔭</i><h3>Lente sin deformar</h3><p>Corrige el ojo de pez con 9800 perfiles y evita que el sujeto se estire cuando pasa por el borde.</p></div>
+      <div class="f"><i>🎨</i><h3>Color y filtros</h3><p>D-Log, S-Log, V-Log y LUTs, ruedas de color, histograma y filtros que ves en vivo antes de renderizar.</p></div>
+      <div class="f"><i>✂️</i><h3>Montaje y transiciones</h3><p>Cortá, duplicá y reordená; fundidos, a negro, a blanco y barrido entre partes.</p></div>
+      <div class="f"><i>🔍</i><h3>4K y ProRes</h3><p>Upscale a 4K con Real-ESRGAN y exportación en H.264, H.265 de 10 bits o ProRes para seguir editando.</p></div>
+      <div class="f"><i>🌡️</i><h3>Cuida tu compu</h3><p>Vigila la temperatura y frena antes del límite; pausá y seguí un render cuando quieras. Editá también desde el iPad.</p></div>
     </section>
 
-    <ul class="que">
-      <li>Reencuadre 9:16, 4:5 o 1:1 que sigue al sujeto</li>
-      <li>Cámara lenta y rampas de velocidad con optical flow</li>
-      <li>Estabilización con el giroscopio de GoPro, DJI y blackbox</li>
-      <li>Corrección de ojo de pez y de aberración cromática</li>
-      <li>Color con perfiles Log, LUTs y ruedas</li>
-      <li>Exporta en 4K: H.264, H.265 de 10 bits y ProRes</li>
-      <li>Transiciones: fundido, a negro, a blanco y barrido</li>
-      <li>Interfaz en español o inglés</li>
-    </ul>
-  </main>
+    <h2>Del clip al reel en tres pasos</h2>
+    <p class="sub2">Sin cuentas ni suscripciones. En español o en inglés.</p>
+    <section class="pasos">
+      <div><b>Abrí tu video</b><span>Desde la carpeta de entrada, pegando la ruta o arrastrándolo.</span></div>
+      <div><b>Analizá y elegí a quién seguir</b><span>Tocás al sujeto en el video; el recuadro lo sigue solo y lo podés corregir.</span></div>
+      <div><b>Renderizá</b><span>Vertical, con cámara lenta, color y en 4K, listo para Instagram, TikTok o Shorts.</span></div>
+    </section>
+
+    <h2 id="descargar">Descargalo gratis</h2>
+    <p class="sub2">La instalación baja Python, PyTorch y los modelos de IA la primera vez.</p>
+    <section class="descargas" aria-label="Descargas">
+      <div class="tarjeta">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.1 10.4 4v7.2H3V5.1Zm0 13.8 7.4 1.1v-7.1H3v6Zm8.3 1.2L21 21.5v-8.6h-9.7v7.2Zm0-16.2v7.3H21V2.5l-9.7 1.4Z"/></svg>Windows</h3>
+        <p class="req">Windows 10 u 11 de 64 bits. Con placa NVIDIA (RTX) va mucho más rápido.</p>
+        <a class="boton" href="Retimorph-Windows.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>Descargar para Windows</a>
+        <details><summary>Cómo se instala</summary><ol>
+          <li>Abrí <b>Retimorph-Windows.exe</b>. Si aparece "Windows protegió tu PC": <i>Más información</i> → <i>Ejecutar de todas formas</i>.</li>
+          <li>Se bajan Python, PyTorch y los modelos (unos 4 GB la primera vez). No cierres la ventana negra.</li>
+          <li>Queda en el menú Inicio y en el escritorio. Tus videos van en Documentos\Retimorph (si ya tenías Reencuadre IA, sigue usando su carpeta).</li>
+        </ol></details>
+      </div>
+      <div class="tarjeta">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5Z"/></svg>Mac</h3>
+        <p class="req">Mac con chip Apple (M1, M2, M3, M4 o posterior) y macOS 13 o más nuevo.</p>
+        <a class="boton" href="Retimorph-Mac.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>Descargar para Mac</a>
+        <details><summary>Cómo se instala</summary><ol>
+          <li>Abrí <b>Retimorph-Mac.zip</b> (se descomprime solo) y arrastrá <b>Retimorph</b> a Aplicaciones.</li>
+          <li>La primera vez macOS no la deja abrir porque no está firmada por Apple: <i>Ajustes del Sistema</i> → <i>Privacidad y seguridad</i> → <i>Abrir de todos modos</i>.</li>
+          <li>Se abre la Terminal y baja Python, PyTorch y los modelos (unos 1,5 GB). Al terminar, la app se abre sola. Tus videos van en Películas/Retimorph.</li>
+        </ol></details>
+      </div>
+    </section>
+    <p class="gratis">Gratis y de código abierto · antes se llamaba Reencuadre IA</p>
+  </div>
 
   <footer>
     <a class="insta" href="https://www.instagram.com/compra_btc/" target="_blank" rel="noopener">
