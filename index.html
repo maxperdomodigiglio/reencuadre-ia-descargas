@@ -63,6 +63,9 @@
     footer a.insta:hover { background:var(--bg2); } footer a.insta svg { width:24px; height:24px; }
     footer .chico { display:block; margin-top:10px; color:var(--sub); font-size:13px; } footer .chico a { color:var(--sub); }
     nav a.chip { white-space:nowrap; }
+    .idioma { display:inline-flex; border:1px solid var(--borde); border-radius:99px; overflow:hidden; }
+    .idioma button { background:none; border:0; color:var(--sub); font:600 12px system-ui; padding:5px 9px; cursor:pointer; }
+    .idioma button.on { background:var(--bg3); color:var(--txt); }
     @media (max-width:520px) { nav a[href='#funciones'] { display:none; } }
     @media (prefers-reduced-motion:reduce) { a.boton { transition:none; } }
   </style>
@@ -70,7 +73,7 @@
 <body>
   <div class="ancho">
     <nav><img src="icono.png" alt=""><b>RETIMORPH</b><span class="esp"></span>
-      <a href="#funciones">Funciones</a><a class="chip" href="#descargar">Descargar gratis</a></nav>
+      <span class="idioma"><button data-l="es">ES</button><button data-l="en">EN</button></span><a href="#funciones">Funciones</a><a class="chip" href="#descargar">Descargar gratis</a></nav>
 
     <header class="hero">
       <span class="pildora">Versión 1.6.0 · gratis · Windows y Mac</span>
@@ -165,6 +168,61 @@
         });
       });
     })();
+  </script>
+<script>
+  // Español / inglés: textos en inglés por elemento; el español es el HTML original
+  (function () {
+    var EN = [
+      ['nav a[href="#funciones"]', ['Features']], ['nav a.chip', ['Free download']],
+      ['.pildora', ['Version 1.6.0 · free · Windows & Mac']],
+      ['h1', ['Your footage, vertical and <span>following the subject</span>']],
+      ['.bajada', ['Open your drone, FPV or GoPro video and Retimorph turns it into a <b>9:16 reel</b> that follows whoever you pick, with <b>smooth slow motion</b>, <b>gyro stabilization</b>, lens correction, color and 4K.']],
+      ['.ctas a', ['Download for Windows', 'Download for Mac']],
+      ['.nota', ['Windows 10/11 · Apple silicon Mac · everything runs on your computer, nothing is uploaded']],
+      ['.demo p', ['Original GoPro shot (left) → 9:16 reel that follows the subject automatically (right)']],
+      ['main h2, .ancho > h2', ['Everything an action reel needs', 'From clip to reel in three steps', 'Download it for free']],
+      ['.sub2', ['Built for FPV, drones and sports, where the subject moves all over the frame.', 'No accounts, no subscriptions. In English or Spanish.', 'The first install downloads Python, PyTorch and the AI models.']],
+      ['.f h3', ['Follows the subject', 'AI slow motion', 'Gyro stabilization', 'No lens distortion', 'Color and filters', 'Editing and transitions', '4K and ProRes', 'Protects your computer']],
+      ['.f p', ['Splits the shots, recognizes people, boards, bikes, cars and dogs, and builds a smooth 9:16, 4:5 or 1:1 that follows them.',
+        'Optical flow (RIFE): speed ramps drawn on the timeline, 60/120 fps and slow motion without stutter.',
+        'Reads the gyro from GoPro, DJI and Insta360 or your Betaflight blackbox; levels the horizon and fixes rolling shutter.',
+        'Corrects fisheye with 9,800 lens profiles and keeps the subject from stretching at the edges.',
+        'D-Log, S-Log, V-Log and LUTs, color wheels, histogram and filters you preview live before rendering.',
+        'Cut, duplicate and rearrange; dissolves, dip to black or white and wipes between clips.',
+        '4K upscale with Real-ESRGAN and export to H.264, 10-bit H.265 or ProRes for further editing.',
+        'Watches the temperature and slows down before the limit; pause and resume renders anytime. Edit from your iPad too.']],
+      ['.pasos b', ['Open your video', 'Analyze and pick who to follow', 'Render']],
+      ['.pasos span', ['From the input folder, by pasting the path or by dragging it in.', 'Tap the subject in the video; the crop follows it and you can adjust it.', 'Vertical, with slow motion, color and in 4K, ready for Instagram, TikTok or Shorts.']],
+      ['.tarjeta .req', ['Windows 10 or 11, 64-bit. Much faster with an NVIDIA (RTX) GPU.', 'Mac with Apple silicon (M1, M2, M3, M4 or later) and macOS 13 or newer.']],
+      ['.tarjeta a.boton', ['Download for Windows', 'Download for Mac']],
+      ['details summary', ['How to install', 'How to install']],
+      ['details ol', ['<li>Open <b>Retimorph-Windows.exe</b>. If "Windows protected your PC" appears: <i>More info</i> → <i>Run anyway</i>.</li><li>Python, PyTorch and the models are downloaded (about 4 GB the first time). Don\'t close the black window.</li><li>It shows up in the Start menu and on the desktop. Your videos go to Documents\\Retimorph.</li>',
+        '<li>Open <b>Retimorph-Mac.zip</b> (it unzips itself) and drag <b>Retimorph</b> to Applications.</li><li>The first time macOS blocks it because it is not signed by Apple: <i>System Settings</i> → <i>Privacy &amp; Security</i> → <i>Open Anyway</i>.</li><li>Terminal opens and downloads Python, PyTorch and the models (about 1.5 GB). When done, the app opens by itself. Your videos go to Movies/Retimorph.</li>']],
+      ['.gratis', ['Free and open source · formerly Reencuadre IA']],
+      ['footer .chico', ['Open source on <a href="https://github.com/maxperdomodigiglio/reencuadre-ia">GitHub</a>']]
+    ];
+    var ES = [], titulo = document.title;
+    EN.forEach(function (e, k) {
+      var els = document.querySelectorAll(e[0]); ES[k] = [];
+      els.forEach(function (el, i) { if (e[1][i] === undefined) return; var t = el.querySelector('svg') ? el.lastChild : null; ES[k][i] = t ? t.nodeValue : el.innerHTML; });
+    });
+    function poner(l) {
+      EN.forEach(function (e, k) {
+        document.querySelectorAll(e[0]).forEach(function (el, i) {
+          var v = l === 'en' ? e[1][i] : ES[k][i]; if (v === undefined) return;
+          if (el.querySelector('svg')) el.lastChild.nodeValue = l === 'en' ? v : v; else el.innerHTML = v;
+        });
+      });
+      document.documentElement.lang = l;
+      document.title = l === 'en' ? 'Retimorph — AI vertical reframing for FPV and action · Windows & Mac' : titulo;
+      document.querySelectorAll('.idioma button').forEach(function (b) { b.classList.toggle('on', b.dataset.l === l); });
+      try { localStorage.setItem('idioma', l); } catch (x) {}
+    }
+    var l = null; try { l = localStorage.getItem('idioma'); } catch (x) {}
+    if (!l) l = /^es/i.test(navigator.language || 'es') ? 'es' : 'en';
+    document.querySelectorAll('.idioma button').forEach(function (b) { b.onclick = function () { poner(b.dataset.l); }; });
+    poner(l);
+  })();
   </script>
 </body>
 </html>
