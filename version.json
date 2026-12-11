@@ -1,27 +1,27 @@
 {
- "version": "1.8.2",
+ "version": "1.8.3",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Vuelve el cuidado de temperatura seguro por defecto (frena también por potencia): el de la 1.8.0/1.8.1 podía apagar una notebook. El permisivo queda como opción «Rápido».",
-   "Optical flow más liviano cuando la salida es más chica que el recorte (por ejemplo 4K a 1080): menos trabajo y menos calor por cuadro.",
-   "Los tramos en reversa se renderizan mucho más rápido y actualizar no tira las partes ya hechas."
+   "Si abrís Retimorph de nuevo mientras renderiza, ya no se abre una segunda copia que haga el mismo render (el doble de calor y una parte rota).",
+   "Un render avisa si otra ventana ya lo está haciendo.",
+   "Sigue el cuidado de temperatura seguro por defecto y los tramos en reversa y la cámara lenta más livianos."
   ],
   "en": [
-   "Safe temperature protection is back as the default (it also brakes on power draw): the 1.8.0/1.8.1 one could shut down a laptop. The permissive one stays as the «Fast» option.",
-   "Lighter optical flow when the output is smaller than the crop (e.g. 4K to 1080): less work and less heat per frame.",
-   "Reversed sections render much faster and updating keeps finished render parts."
+   "Opening Retimorph again while it renders no longer starts a second copy doing the same render (double heat and a broken part).",
+   "A render warns you if another window is already doing it.",
+   "Safe temperature protection stays the default, with lighter reversed sections and slow motion."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "748e6bdd3b76d7e6ea18580614272451b5cb7dab75cf5f736f76076055466705",
-  "bytes": 11962071
+  "sha256": "fe5569357593383840c6b40338eb214639f9014beeb3ff6362b463dbf65d7fd4",
+  "bytes": 11967333
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "5254df3c0ca5f8dd823ac461a7bfff1ba675db4b3f995b487038f8814b5438ad",
-  "bytes": 885372
+  "sha256": "f9ae8c62e5918a3c3175a8179e25127d89582054b42c6620918aacd2ec711e86",
+  "bytes": 885944
  }
 }
