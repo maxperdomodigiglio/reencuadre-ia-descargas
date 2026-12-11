@@ -1,27 +1,29 @@
 {
- "version": "1.8.4",
+ "version": "1.9.0",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Cerrar Retimorph (la ventana o el botón ⏻) apaga todos sus procesos, también copias que hayan quedado abiertas. Si hay un render en curso, pregunta antes.",
-   "Se abre una sola copia: si lo abrís de nuevo mientras renderiza, usa la que ya está.",
-   "Trabajos muestra los renders reales: los de otra ventana (con Detener), los que quedaron a medias en cualquier proyecto (Retomar) y si hay copias de más (Cerrar las otras)."
+   "Versión Light para el iPhone: al escanear el QR se abre una interfaz pensada para el teléfono (Clips, Trabajos, Videos). Subís videos desde el carrete, ves el encuadre en 9:16, 4:5, 1:1 o 16:9, exportás y guardás el video en el iPhone. «Completa» abre el editor entero.",
+   "Reconocimiento de sujetos con YOLO26: en las pruebas siguió más tiempo seguido a la persona o al vehículo principal, con menos cortes de pista.",
+   "Un clip que quedaba «analizando» para siempre después de un apagón vuelve solo a su estado real.",
+   "Revisión general: los videos exportados muestran miniatura y se descargan directo; ajustes de traducción y de configuración."
   ],
   "en": [
-   "Closing Retimorph (the window or the ⏻ button) shuts down all its processes, including copies left open. If a render is running, it asks first.",
-   "Only one copy opens: opening it again while rendering uses the existing one.",
-   "Jobs shows the real renders: those of another window (with Stop), half-done ones in any project (Resume) and extra copies (Close the others)."
+   "Light version for the iPhone: scanning the QR opens an interface made for the phone (Clips, Jobs, Videos). Upload videos from the camera roll, preview the framing in 9:16, 4:5, 1:1 or 16:9, export and save the video to the iPhone. «Full» opens the whole editor.",
+   "Subject recognition with YOLO26: in tests it followed the main person or vehicle for longer, with fewer broken tracks.",
+   "A clip left «analyzing» forever after a power cut goes back to its real state on its own.",
+   "General review: exported videos show a thumbnail and download directly; translation and configuration fixes."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "b3cd8d2f9ded406555dd72bf060314571520df2204a4cbed115439bb821c1de6",
-  "bytes": 11970986
+  "sha256": "dc814728b5a957ce02246e00f57e2669872c7a1136801253a955baa9e7ad5c87",
+  "bytes": 11975448
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "887b9f30c3ee4092cfa380dcaf71e388043b1e64e2833da411ecd500d9d7023d",
-  "bytes": 891931
+  "sha256": "80d5feb2848388c3473242a1b761fbbd7090059310a2cef56d3ba665da7b519e",
+  "bytes": 907752
  }
 }
