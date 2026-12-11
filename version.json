@@ -1,29 +1,29 @@
 {
- "version": "1.9.0",
+ "version": "1.10.0",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Versión Light para el iPhone: al escanear el QR se abre una interfaz pensada para el teléfono (Clips, Trabajos, Videos). Subís videos desde el carrete, ves el encuadre en 9:16, 4:5, 1:1 o 16:9, exportás y guardás el video en el iPhone. «Completa» abre el editor entero.",
-   "Reconocimiento de sujetos con YOLO26: en las pruebas siguió más tiempo seguido a la persona o al vehículo principal, con menos cortes de pista.",
-   "Un clip que quedaba «analizando» para siempre después de un apagón vuelve solo a su estado real.",
-   "Revisión general: los videos exportados muestran miniatura y se descargan directo; ajustes de traducción y de configuración."
+   "Biblioteca nueva: ocupa toda la pantalla, miniaturas más grandes en tres tamaños (S, M, L) que se acomodan solas al ancho, y vista en lista con todos los datos.",
+   "Cada carpeta es un proyecto con sus clips y sus secuencias. Arrastrá clips a carpetas o a secuencias, y secuencias a carpetas; clic derecho (o ⋯) muestra las acciones. Se ve cuántos clips faltan analizar y qué secuencia está abierta o renderizando.",
+   "Editor reorganizado: original y resultado grandes y sincronizados, inspector a la derecha y montaje abajo. Con ⤢ (o las teclas 1 y 2) se amplía uno y el otro queda en miniatura.",
+   "Paneles plegables, inspector que se oculta, ayudas al pasar el mouse y explicaciones largas en botones «Cómo se usa»."
   ],
   "en": [
-   "Light version for the iPhone: scanning the QR opens an interface made for the phone (Clips, Jobs, Videos). Upload videos from the camera roll, preview the framing in 9:16, 4:5, 1:1 or 16:9, export and save the video to the iPhone. «Full» opens the whole editor.",
-   "Subject recognition with YOLO26: in tests it followed the main person or vehicle for longer, with fewer broken tracks.",
-   "A clip left «analyzing» forever after a power cut goes back to its real state on its own.",
-   "General review: exported videos show a thumbnail and download directly; translation and configuration fixes."
+   "New library: uses the whole screen, bigger thumbnails in three sizes (S, M, L) that fit the width on their own, and a list view with all the details.",
+   "Each folder is a project with its clips and its sequences. Drag clips to folders or sequences, and sequences to folders; right-click (or ⋯) shows the actions. You can see how many clips are left to analyze and which sequence is open or rendering.",
+   "Reorganized editor: big, synced original and result, inspector on the right and edit at the bottom. ⤢ (or keys 1 and 2) enlarges one and keeps the other as a thumbnail.",
+   "Collapsible panels, a hideable inspector, hover tips and long explanations behind «How it works» buttons."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "dc814728b5a957ce02246e00f57e2669872c7a1136801253a955baa9e7ad5c87",
-  "bytes": 11975448
+  "sha256": "b96a5f29604d227ade04f9195d1495bfcf39b43db1d36d8ef90f9be575384e8b",
+  "bytes": 11990424
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "80d5feb2848388c3473242a1b761fbbd7090059310a2cef56d3ba665da7b519e",
-  "bytes": 907752
+  "sha256": "a4cfb30ae4f1f09bf09a3c94bc84ffab11180695d9d314048cf7c548691488ca",
+  "bytes": 924457
  }
 }
