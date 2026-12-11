@@ -1,31 +1,25 @@
 {
- "version": "1.8.0",
+ "version": "1.8.1",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Render mucho más rápido: el cuidado de la temperatura ya no frena por la potencia ni a los 72-80 °C normales de una notebook; ahora frena solo cerca del límite de la placa (niveles Normal, Fuerte y Apagado).",
-   "Seguimiento sin cabeceos: si el sujeto sale de cuadro y vuelve, o el recuadro llega al borde de la imagen, se mueve suave como un camarógrafo.",
-   "Biblioteca de clips: agregá varios videos a la vez (o una carpeta entera), ordenalos en carpetas, analizalos en tanda y mandalos a una secuencia.",
-   "Botón para actualizar la app desde adentro.",
-   "El encoder recibe los cuadros en paralelo y el upscale con IA se usa solo cuando hace falta agrandar 2x o más."
+   "Los tramos en reversa se renderizan mucho más rápido (antes reabría el video en cada cuadro).",
+   "Actualizar ya no tira las partes de un render a medias: tocá Retomar y sigue desde donde quedó."
   ],
   "en": [
-   "Much faster renders: temperature protection no longer slows down for power draw or at a laptop's normal 72-80 °C; it now brakes only near the card's limit (Normal, Strong and Off levels).",
-   "Smoother tracking: when the subject leaves the frame and comes back, or the crop reaches the image edge, it moves smoothly like a camera operator.",
-   "Clip library: add several videos at once (or a whole folder), sort them into folders, analyze them in a batch and send them to a sequence.",
-   "Button to update the app from inside.",
-   "The encoder receives frames in parallel and AI upscaling is used only when enlarging 2x or more."
+   "Reversed sections render much faster (it used to reopen the video on every frame).",
+   "Updating no longer throws away the finished parts of a half-done render: tap Resume and it continues where it left off."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "4c5d45cbf5878478956ca15f6a75386d4c702a2f9301ac3d83c3674648992f0a",
-  "bytes": 11963081
+  "sha256": "d0939164ba455ce58a4da265cd1472ad1efc32e17a8c055cd47083af1266075d",
+  "bytes": 11963244
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "a547dbca1ce3e0a7249915d8054e6136b1457f837c122c3852d10d27eb75cfb0",
-  "bytes": 884367
+  "sha256": "2fc48adc34e523ce308c4cabdb24a27097a6d0baeb963a7dcf07131854c2c699",
+  "bytes": 884808
  }
 }
