@@ -1,31 +1,27 @@
 {
- "version": "1.10.2",
+ "version": "1.11.0",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Actualizaciones más seguras: Retimorph solo instala el instalador que bajó y verificó, y comprueba de nuevo su huella antes de correrlo.",
-   "En modo «Cuidar la temperatura: Seguro», ProRes y los encoders por procesador usan la mitad de los núcleos, para que la notebook no acumule calor.",
-   "Si una reparación de la instalación falla, la app sigue funcionando con lo que ya estaba instalado.",
-   "El instalador de Windows solo acepta una carpeta nueva, vacía o de una instalación anterior, y comprueba los paquetes de PyTorch que descarga.",
-   "Mac: la herramienta de instalación se verifica antes de usarse y la app espera más al servidor la primera vez."
+   "Sugerir: Retimorph busca en el giroscopio (o en el movimiento de la imagen) los flips, giros y saltos para ponerles cámara lenta, y el tiempo quieto del principio y del final para recortarlo. Elegís qué aplicar y se deshace con Ctrl+Z.",
+   "Aire hacia adelante: el recuadro deja espacio delante del sujeto, hacia donde se mueve, como un camarógrafo. Se regula por toma (0 % = centrado como antes).",
+   "La vista de la izquierda ahora dice «Corregido» cuando ya tiene la corrección de lente o la estabilización, y el botón «Sin corregir» (tecla C) muestra el cuadro tal como salió de la cámara."
   ],
   "en": [
-   "Safer updates: Retimorph only installs the installer it downloaded and verified, and checks its fingerprint again before running it.",
-   "With «Mind the temperature: Safe», ProRes and the CPU encoders use half of the cores, so the laptop doesn't build up heat.",
-   "If an installation repair fails, the app keeps working with what was already installed.",
-   "The Windows installer only accepts a new, empty or previous-installation folder, and checks the PyTorch packages it downloads.",
-   "Mac: the install tool is verified before use and the app waits longer for the server the first time."
+   "Suggest: Retimorph looks in the gyro (or the image motion) for flips, turns and jumps to slow them down, and for still time at the start and end to trim it. You choose what to apply, and Ctrl+Z undoes it.",
+   "Lead room: the crop leaves space in front of the subject, where it is moving, like a camera operator. It is set per shot (0 % = centered as before).",
+   "The left view now says «Corrected» when it already has the lens correction or stabilization, and the «Uncorrected» button (key C) shows the frame as it came out of the camera."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "cfa51d8e14b40ec0e25917657f2b51ccf8f8d6aacd7005fb835c85fdf13489fc",
-  "bytes": 11996828
+  "sha256": "5edd516c6b600e32a63d56a3ca388cea53b15858b2f001b1dfa96d797d4b64d8",
+  "bytes": 12003091
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "6295e74b82bc904b14794999cba01ae451a03db06c1a9f9e044d0308245e7bf5",
-  "bytes": 927101
+  "sha256": "1ec92cf1a0a0db5a4ef5cb773b7d07e91f6ed099408dd50348ed910619a46fdb",
+  "bytes": 939601
  }
 }
