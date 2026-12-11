@@ -1,29 +1,31 @@
 {
- "version": "1.10.1",
+ "version": "1.10.2",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Instalador de Windows más seguro: los accesos para abrir Retimorph se crean solo cuando los componentes quedaron instalados, no se puede instalar en la raíz de un disco ni en carpetas del sistema, y «Modificar» en Aplicaciones de Windows repara la instalación.",
-   "Cierre más confiable: Retimorph detecta si quedan ventanas abiertas sin tocar los archivos de Edge, y cerrar la ventana durante una actualización ya no deja un servidor abierto.",
-   "Cerrar el cartel «Abriendo Retimorph…» ya no cancela la apertura.",
-   "Documentación revisada."
+   "Actualizaciones más seguras: Retimorph solo instala el instalador que bajó y verificó, y comprueba de nuevo su huella antes de correrlo.",
+   "En modo «Cuidar la temperatura: Seguro», ProRes y los encoders por procesador usan la mitad de los núcleos, para que la notebook no acumule calor.",
+   "Si una reparación de la instalación falla, la app sigue funcionando con lo que ya estaba instalado.",
+   "El instalador de Windows solo acepta una carpeta nueva, vacía o de una instalación anterior, y comprueba los paquetes de PyTorch que descarga.",
+   "Mac: la herramienta de instalación se verifica antes de usarse y la app espera más al servidor la primera vez."
   ],
   "en": [
-   "Safer Windows installer: the shortcuts that open Retimorph are created only once the components are installed, it cannot be installed in a drive root or system folders, and «Modify» in Windows Apps repairs the installation.",
-   "More reliable closing: Retimorph detects open windows without touching Edge's files, and closing the window during an update no longer leaves a server running.",
-   "Closing the «Opening Retimorph…» notice no longer cancels the launch.",
-   "Revised documentation."
+   "Safer updates: Retimorph only installs the installer it downloaded and verified, and checks its fingerprint again before running it.",
+   "With «Mind the temperature: Safe», ProRes and the CPU encoders use half of the cores, so the laptop doesn't build up heat.",
+   "If an installation repair fails, the app keeps working with what was already installed.",
+   "The Windows installer only accepts a new, empty or previous-installation folder, and checks the PyTorch packages it downloads.",
+   "Mac: the install tool is verified before use and the app waits longer for the server the first time."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "8bdb622ec1e05687c9a5de21e89c77edc64070d0337d9f37b035fcf535cc3f5f",
-  "bytes": 11995519
+  "sha256": "cfa51d8e14b40ec0e25917657f2b51ccf8f8d6aacd7005fb835c85fdf13489fc",
+  "bytes": 11996828
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "070c7b5857f58a20376caa60a24b61916a34815bef83b6220e5d153a4efb5814",
-  "bytes": 925486
+  "sha256": "6295e74b82bc904b14794999cba01ae451a03db06c1a9f9e044d0308245e7bf5",
+  "bytes": 927101
  }
 }
