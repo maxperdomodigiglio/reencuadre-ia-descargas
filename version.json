@@ -1,25 +1,27 @@
 {
- "version": "1.8.1",
+ "version": "1.8.2",
  "fecha": "2026-12-11",
  "notas": {
   "es": [
-   "Los tramos en reversa se renderizan mucho más rápido (antes reabría el video en cada cuadro).",
-   "Actualizar ya no tira las partes de un render a medias: tocá Retomar y sigue desde donde quedó."
+   "Vuelve el cuidado de temperatura seguro por defecto (frena también por potencia): el de la 1.8.0/1.8.1 podía apagar una notebook. El permisivo queda como opción «Rápido».",
+   "Optical flow más liviano cuando la salida es más chica que el recorte (por ejemplo 4K a 1080): menos trabajo y menos calor por cuadro.",
+   "Los tramos en reversa se renderizan mucho más rápido y actualizar no tira las partes ya hechas."
   ],
   "en": [
-   "Reversed sections render much faster (it used to reopen the video on every frame).",
-   "Updating no longer throws away the finished parts of a half-done render: tap Resume and it continues where it left off."
+   "Safe temperature protection is back as the default (it also brakes on power draw): the 1.8.0/1.8.1 one could shut down a laptop. The permissive one stays as the «Fast» option.",
+   "Lighter optical flow when the output is smaller than the crop (e.g. 4K to 1080): less work and less heat per frame.",
+   "Reversed sections render much faster and updating keeps finished render parts."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "d0939164ba455ce58a4da265cd1472ad1efc32e17a8c055cd47083af1266075d",
-  "bytes": 11963244
+  "sha256": "748e6bdd3b76d7e6ea18580614272451b5cb7dab75cf5f736f76076055466705",
+  "bytes": 11962071
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "2fc48adc34e523ce308c4cabdb24a27097a6d0baeb963a7dcf07131854c2c699",
-  "bytes": 884808
+  "sha256": "5254df3c0ca5f8dd823ac461a7bfff1ba675db4b3f995b487038f8814b5438ad",
+  "bytes": 885372
  }
 }
