@@ -1,27 +1,27 @@
 {
- "version": "1.11.0",
- "fecha": "2026-12-11",
+ "version": "1.11.1",
+ "fecha": "2026-12-12",
  "notas": {
   "es": [
-   "Sugerir: Retimorph busca en el giroscopio (o en el movimiento de la imagen) los flips, giros y saltos para ponerles cámara lenta, y el tiempo quieto del principio y del final para recortarlo. Elegís qué aplicar y se deshace con Ctrl+Z.",
-   "Aire hacia adelante: el recuadro deja espacio delante del sujeto, hacia donde se mueve, como un camarógrafo. Se regula por toma (0 % = centrado como antes).",
-   "La vista de la izquierda ahora dice «Corregido» cuando ya tiene la corrección de lente o la estabilización, y el botón «Sin corregir» (tecla C) muestra el cuadro tal como salió de la cámara."
+   "El recuadro ya no salta cuando pierde al sujeto: si tiene que ir a buscarlo (o a otro), lo hace con un paneo suave, y no persigue detecciones fugaces.",
+   "El sujeto que elegís se sigue aunque el detector le cambie el número (después de un giro, una ola o algo que lo tape un momento): ya no hace falta volver a elegirlo.",
+   "Al volver a analizar, los sujetos elegidos a mano pasan a la numeración nueva. Los que ya no existen se marcan en la lista y no cuentan, en vez de dejar el recuadro quieto."
   ],
   "en": [
-   "Suggest: Retimorph looks in the gyro (or the image motion) for flips, turns and jumps to slow them down, and for still time at the start and end to trim it. You choose what to apply, and Ctrl+Z undoes it.",
-   "Lead room: the crop leaves space in front of the subject, where it is moving, like a camera operator. It is set per shot (0 % = centered as before).",
-   "The left view now says «Corrected» when it already has the lens correction or stabilization, and the «Uncorrected» button (key C) shows the frame as it came out of the camera."
+   "The crop no longer jumps when it loses the subject: when it has to go find it (or another one) it pans smoothly, and it ignores fleeting detections.",
+   "The subject you choose keeps being followed even if the detector gives it a new number (after a turn, a wave or a brief occlusion): no need to pick it again.",
+   "When you analyze again, hand-picked subjects move to the new numbering. Those that no longer exist are marked in the list and ignored, instead of freezing the crop."
   ]
  },
  "pagina": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/",
  "windows": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Windows.exe",
-  "sha256": "5edd516c6b600e32a63d56a3ca388cea53b15858b2f001b1dfa96d797d4b64d8",
-  "bytes": 12003091
+  "sha256": "1d21bff2d186387cfdc00b0f69fec1def90131a6098556bc8d48a3d8aa1277b4",
+  "bytes": 12009054
  },
  "mac": {
   "url": "https://maxperdomodigiglio.github.io/reencuadre-ia-descargas/Retimorph-Mac.zip",
-  "sha256": "1ec92cf1a0a0db5a4ef5cb773b7d07e91f6ed099408dd50348ed910619a46fdb",
-  "bytes": 939601
+  "sha256": "60fbfebf6c6f882dce897dc38c6171ff16368af4f053210dbbd9a44083d55944",
+  "bytes": 943523
  }
 }
